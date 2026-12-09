@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "adf-quake-de-mj"
+        },
+        "ls_usgs_rest_properties_typeProperties_url": {
+            "value": "https://earthquake.usgs.gov/"
+        },
+        "ls_adls_quake_properties_typeProperties_url": {
+            "value": "https://quakelakemj01.dfs.core.windows.net/"
+        }
+    }
+}
